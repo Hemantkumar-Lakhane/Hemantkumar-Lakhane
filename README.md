@@ -82,11 +82,11 @@ I am a B.Tech Computer Science student specializing in **AI/ML** at the **Vishwa
 ## 🏆 Certifications
 
 *   **Infosys Springboard (2024-2025):**
-    *   Artificial Intelligence Foundation
-    *   Introduction to Deep Learning
-    *   Natural Language Processing
-    *   Introduction to AI
-    *   Front End Web Developer
+    *   [Artificial Intelligence Foundation](https://drive.google.com/file/d/1A1xfr_On_K7CTsElSi4AKLQ83fTOkxsu/view?usp=sharing)
+    *   [Introduction to Deep Learning](https://drive.google.com/file/d/1we4D_G9l7OnjTGrFVc7y4v_-AYISu0FC/view?usp=sharing)
+    *   [Introduction to Natural Language Processing](https://drive.google.com/file/d/1__8Ap7AZPk6agYiBLQAVPdkbxL4hlHAl/view?usp=sharing)
+    *   [Introduction to Artificial Intelligence](https://drive.google.com/file/d/1YRF15q8MA-zmYUyj4ef8qLmbZ7cjPzYI/view?usp=sharing)
+    *   [Front End Web Developer](https://drive.google.com/file/d/1QpUBSRKTP1TAfMf-jQNbLkyNN8oNjFob/view?usp=sharing)
     *   Data Analysis Using Excel
 
 ---
