@@ -55,11 +55,12 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 
 | Project | Key Highlight | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **NutriLabel AI** | Multimodal OCR & RAG pipeline with clinically grounded user profiles. Presented @ **AdComSys 2026**, forthcoming in **Springer** book series. | React, FastAPI, PostgreSQL, Supabase, RAG | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/label-insight-pro) |
+| **NutriLabel AI** | Multimodal OCR & semantic retrieval pipeline with clinically grounded user profiles. Presented @ **AdComSys 2026**, forthcoming in **Springer** book series. | React, FastAPI, PostgreSQL, Supabase, Data Pipelines | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/label-insight-pro) |
 | **ModelForge AI Studio** | Client-side ML training & inference platform running 100% in-browser using WebGL shader bindings for acceleration. | TensorFlow.js, WebGL, React, WebRTC | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/browser-teachable) |
 | **FlowWave AI** | Green Corridor real-time emergency routing combining OSRM pathfinding, WebSockets, and live Leaflet visualizations. | React, Supabase Realtime, OSRM API, Leaflet | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/flowwave-ai) |
 | **Advanced Plagiarism Checker**| Hybrid plagiarism comparison engine utilizing native C shared libraries via ctypes for high-performance string matching. | Python, C (via ctypes), Flask, CORE API | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kasturirasekar/plagarism-fods) |
 | **IPL Performance Analytics**  | High-performance statistical analysis pipeline executing SQL-like aggregations over 180k+ delivery records. | Pandas, NumPy, Matplotlib, Seaborn | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/IPL_Performance_Analytics) |
+| **Top 1000 Movies Dashboard** | Dual BI dashboards analyzing 1,000 IMDb movies across ratings, runtime, and genre. | Tableau, Power BI, Excel | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_dataanalysis-tableau-datavisualization-ugcPost-7299470405520531456-RYOm) |
 
 </div>
 
@@ -69,7 +70,7 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 
 *   **Undergraduate Researcher** @ *Vishwakarma Institute of Technology, Pune*  
     `Jan 2025 - Present`
-    *   Designed a multimodal AI pipeline (OCR + RAG + LLM reasoning) for food label assessment.
+    *   Designed a multimodal data pipeline (OCR + semantic retrieval + LLM reasoning) for food label assessment.
     *   Co-authored research paper presented at **AdComSys 2026** (UEM Kolkata), to be published in a **Springer** book series.
     *   Aligned system recommendations with clinical standards (e.g., glycemic index limits for diabetics).
 *   **B.Tech in Computer Science (AI & ML)** @ *Vishwakarma Institute of Technology, Pune*  
@@ -78,7 +79,14 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 
 ---
 
-## 🏆 Certifications
+## 🏆 Achievements & Competitions
+
+*   **KnowCode 3.0 (National-Level Hackathon):** Secured a position among the **Top 30 teams** (Organized by K. J. Somaiya Institute of Technology & S4DS) — [LinkedIn Post](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_knowcode-hackathon-activity-7421463586226716672-2DLb).
+*   **Merge Conflict 2026 (48-Hour Hackathon):** Participated and built collaborative software prototypes (Organized by MDG Space) — [Certificate Proof](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_merge-conflict-48-hour-hackathon-2026-certificate-activity-7438595284831678464-JUiT).
+
+---
+
+## 📜 Certifications
 
 *   **Infosys Springboard (2024-2025):**
     *   [Artificial Intelligence Foundation](https://drive.google.com/file/d/1A1xfr_On_K7CTsElSi4AKLQ83fTOkxsu/view?usp=sharing)
@@ -86,7 +94,6 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
     *   [Introduction to Natural Language Processing](https://drive.google.com/file/d/1__8Ap7AZPk6agYiBLQAVPdkbxL4hlHAl/view?usp=sharing)
     *   [Introduction to Artificial Intelligence](https://drive.google.com/file/d/1YRF15q8MA-zmYUyj4ef8qLmbZ7cjPzYI/view?usp=sharing)
     *   [Front End Web Developer](https://drive.google.com/file/d/1QpUBSRKTP1TAfMf-jQNbLkyNN8oNjFob/view?usp=sharing)
-    *   Data Analysis Using Excel
 
 ---
 
