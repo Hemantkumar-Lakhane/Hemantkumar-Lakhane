@@ -23,14 +23,13 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
-I am a B.Tech Computer Science student specializing in **AI/ML** at the **Vishwakarma Institute of Technology, Pune** (GPA: **9.11/10**). I focus on the intersection of modern full-stack web architectures and applied machine learning.
+I am a Computer Science student specializing in **Artificial Intelligence & Machine Learning** at the **Vishwakarma Institute of Technology, Pune** (B.Tech, GPA: **9.11/10**). I build software that integrates full-stack web applications with applied machine learning models.
 
-*   💻 **Full-Stack Engineering:** Experienced in building responsive clients with React/TypeScript and designing scalable REST APIs in Python (FastAPI/Flask) backed by relational databases (PostgreSQL/Supabase) and Redis caching.
-*   🔬 **Research Milestone:** Presented *NutriLabel AI* (multimodal food label analysis) at **AdComSys 2026**, forthcoming in a peer-reviewed **Springer** book series.
-*   ⚡ **Engineering Focus:** Prioritizing edge compute optimizations (TensorFlow.js/WebGL), clean state management, database query optimization, and containerization.
-*   🎯 **Current Goal:** Seeking Software Engineering (Full-Stack) or AI/ML Internships.
+*   **Academic Research:** Presented *NutriLabel AI* (multimodal food label analysis) at **AdComSys 2026**, forthcoming in a peer-reviewed **Springer** book series.
+*   **Technical Interests:** Full-stack development (React, TypeScript, FastAPI, PostgreSQL) and browser-native machine learning (TensorFlow.js).
+*   **Goal:** Seeking Software Engineering (Full-Stack) or AI/ML Internships.
 
 ---
 
