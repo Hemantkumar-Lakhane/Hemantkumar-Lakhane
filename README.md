@@ -311,13 +311,13 @@ Working under faculty supervision (Prof. Varsha Dange) on applied AI research at
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 June 2026 - To: 01 July 2026
+From: 25 June 2026 - To: 02 July 2026
 
-Python       4 hrs 26 mins         ██████████▓░░░░░░░░░░░░░░   43.26 %
-HTML         2 hrs 8 mins          █████▒░░░░░░░░░░░░░░░░░░░   20.85 %
-Markdown     2 hrs 1 min           █████░░░░░░░░░░░░░░░░░░░░   19.63 %
-TypeScript   25 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 %
-Other        23 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 %
+Python       4 hrs 35 mins         ██████████░░░░░░░░░░░░░░░   40.16 %
+HTML         2 hrs 39 mins         █████▓░░░░░░░░░░░░░░░░░░░   23.33 %
+Markdown     2 hrs 36 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.83 %
+TypeScript   27 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
+JSON         22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
 ```
 
 <!--END_SECTION:waka-->
