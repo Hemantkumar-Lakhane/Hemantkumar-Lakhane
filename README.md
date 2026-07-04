@@ -113,8 +113,9 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6)
 
 <!--START_SECTION:waka-->
+
 ```txt
-From: 25 June 2026 - To: 02 July 2026
+From: 26 June 2026 - To: 03 July 2026
 
 Python       4 hrs 35 mins         ██████████░░░░░░░░░░░░░░░   40.16 %
 HTML         2 hrs 39 mins         █████▓░░░░░░░░░░░░░░░░░░░   23.33 %
@@ -122,6 +123,7 @@ Markdown     2 hrs 36 mins         █████▓░░░░░░░░░
 TypeScript   27 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
 JSON         22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
 ```
+
 <!--END_SECTION:waka-->
 
 <br/>
