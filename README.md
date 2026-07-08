@@ -115,13 +115,13 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 June 2026 - To: 06 July 2026
+From: 30 June 2026 - To: 07 July 2026
 
-HTML         4 hrs 29 mins         ██████████▒░░░░░░░░░░░░░░   41.94 %
-Python       4 hrs 7 mins          █████████▓░░░░░░░░░░░░░░░   38.59 %
-Markdown     1 hr 10 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.95 %
-TypeScript   25 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 %
-Docker       15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
+HTML         5 hrs 51 mins         █████████████████▓░░░░░░░   70.19 %
+Markdown     1 hr 9 mins           ███▒░░░░░░░░░░░░░░░░░░░░░   13.96 %
+CSS          30 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.14 %
+TypeScript   25 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.11 %
+Docker       15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.11 %
 ```
 
 <!--END_SECTION:waka-->
