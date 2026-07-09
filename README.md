@@ -79,7 +79,7 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 <br/>
 
-[![LeetCode Stats](https://leetcode-stats.vercel.app/api?username=hemantkumar_lakhane&theme=dark)](https://leetcode.com/u/hemantkumar_lakhane/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono)](https://leetcode.com/u/hemantkumar_lakhane/)
 
 <!--START_SECTION:waka-->
 
@@ -94,10 +94,7 @@ Python   6 mins                ▒░░░░░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
-<br/>
 
-#### ⏱️ Deep Coding Habits
-![Metrics](github-metrics.svg)
 
 <br/>
 
