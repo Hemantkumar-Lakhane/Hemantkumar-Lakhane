@@ -28,14 +28,14 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building full-stack web applications integrated with applied machine learning models. I enjoy exploring browser-native ML, open-source projects, and architecting scalable software.
 
-*   🔭 Currently building **NutriLabel AI** & **ModelForge AI Studio**
-*   🌱 Deepening my knowledge in **Browser-native ML (TensorFlow.js)** & **High-performance data pipelines**
-*   💬 Ask me about **React, FastAPI, PostgreSQL, and Applied ML**
-*   📫 Reach out at: [lakhanehemant@gmail.com](mailto:lakhanehemant@gmail.com)
+*   Currently building **NutriLabel AI** & **ModelForge AI Studio**
+*   Deepening my knowledge in **Browser-native ML (TensorFlow.js)** & **High-performance data pipelines**
+*   Ask me about **React, FastAPI, PostgreSQL, and Applied ML**
+*   Reach out at: [lakhanehemant@gmail.com](mailto:lakhanehemant@gmail.com)
 
 ---
 
