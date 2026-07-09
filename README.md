@@ -20,6 +20,12 @@
 
 </div>
 
+<div align="center">
+  
+![3D Graph](profile-3d-contrib/profile-night-view.svg)
+
+</div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -69,20 +75,7 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 <div align="center">
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Hemantkumar-Lakhane&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br/>
-
-
-
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&area=true)
-
-<br/>
-
-#### 🏙️ 3D Contribution City
-![3D Graph](profile-3d-contrib/profile-night-view.svg)
 
 <!--START_SECTION:waka-->
 
