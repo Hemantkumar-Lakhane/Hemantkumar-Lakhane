@@ -20,15 +20,9 @@
 
 </div>
 
-<div align="center">
-  
-![3D Graph](profile-3d-contrib/profile-night-view.svg)
-
-</div>
-
 ---
 
-## About Me
+## 🙋‍♂️ About Me
 
 I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building full-stack web applications integrated with applied machine learning models. I enjoy exploring browser-native ML, open-source projects, and architecting scalable software.
 
@@ -71,15 +65,18 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 ---
 
-## 📊 Analytics & Stats
+## 📊 Deep Analytics
 
 <div align="center">
+  <a href="https://github.com/Hemantkumar-Lakhane">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6" alt="Streak" height="195" />
+  </a>
+  <a href="https://leetcode.com/u/hemantkumar_lakhane/">
+    <img src="https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono&width=400" alt="LeetCode Stats" height="195" />
+  </a>
+</div>
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6)
-
-<br/>
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono)](https://leetcode.com/u/hemantkumar_lakhane/)
+<div align="center">
 
 <!--START_SECTION:waka-->
 
@@ -93,14 +90,15 @@ Python   6 mins                ▒░░░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+</div>
 
+---
 
+## 🏙️ Contribution City & Snake
 
-<br/>
-
-#### 🐍 Contribution Graph
-![Snake Animation](https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg)
-
+<div align="center">
+  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" height="250" />
+  <img src="https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg" alt="Snake Animation" height="250" />
 </div>
 
 ---
