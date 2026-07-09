@@ -71,11 +71,15 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 Analytics & Stats
 
 <div align="center">
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6)
+
+<br/>
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono&ext=activity)](https://leetcode.com/u/hemantkumar_lakhane/)
 
 <!--START_SECTION:waka-->
 
