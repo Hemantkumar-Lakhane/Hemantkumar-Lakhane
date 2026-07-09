@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=custom&customColorList=00f2fe,4facfe,00c6ff&height=200&section=header&text=Hemantkumar%20Lakhane&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20CS%20AI/ML%20Student%20%7C%20VIT%20Pune&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:00c6ff&height=200&section=header&text=Hemantkumar%20Lakhane&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20CS%20AI/ML%20Student%20%7C%20VIT%20Pune&descAlignY=55&descSize=18)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&height=50&lines=B.Tech+CS+(AI+%26+ML)+%40+VIT+Pune;Full+Stack+Development+%7C+Applied+ML;Building+Scalable+Intelligent+Systems;Open+to+Internships+%26+Collaborations)](https://git.io/typing-svg)
 
