@@ -15,7 +15,6 @@
 <br/>
 
 ![VIT Pune](https://img.shields.io/badge/VIT%20Pune-B.Tech%20CS%20AI%2FML-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white)
-![GPA](https://img.shields.io/badge/GPA-9.11%2F10-6D28D9?style=flat-square&logo=academia&logoColor=white)
 ![Location](https://img.shields.io/badge/Pune%2C%20India-🇮🇳-4C1D95?style=flat-square)
 ![Profile Views](https://komarev.com/ghpvc/?username=Hemantkumar-Lakhane&style=flat-square&color=7C3AED&label=Profile+Views)
 
@@ -23,17 +22,18 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am a Computer Science student specializing in **Artificial Intelligence & Machine Learning** at the **Vishwakarma Institute of Technology, Pune** (B.Tech, GPA: **9.11/10**). I build software that integrates full-stack web applications with applied machine learning models.
+I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building full-stack web applications integrated with applied machine learning models. I enjoy exploring browser-native ML, open-source projects, and architecting scalable software.
 
-*   **Academic Research:** Presented *NutriLabel AI* (multimodal food label analysis) at **AdComSys 2026**, forthcoming in a peer-reviewed **Springer** book series.
-*   **Technical Interests:** Full-stack development (React, TypeScript, FastAPI, PostgreSQL) and browser-native machine learning (TensorFlow.js).
-*   **Goal:** Seeking Software Engineering (Full-Stack) or AI/ML Internships.
+*   🔭 Currently building **NutriLabel AI** & **ModelForge AI Studio**
+*   🌱 Deepening my knowledge in **Browser-native ML (TensorFlow.js)** & **High-performance data pipelines**
+*   💬 Ask me about **React, FastAPI, PostgreSQL, and Applied ML**
+*   📫 Reach out at: [lakhanehemant@gmail.com](mailto:lakhanehemant@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -42,75 +42,47 @@ I am a Computer Science student specializing in **Artificial Intelligence & Mach
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 | **Backend & Db** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **AI / ML & Data**| ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **DevOps & Tools**| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
+| **AI / ML**| ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **DevOps**| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Open Source & Projects
 
 <div align="center">
 
-| Project | Key Highlight | Tech Stack | Link |
+| Project | Highlights | Tech Stack | Repo |
 | :--- | :--- | :--- | :--- |
-| **NutriLabel AI** | Multimodal OCR & semantic retrieval pipeline with clinically grounded user profiles. Presented @ **AdComSys 2026**, forthcoming in **Springer** book series. | React, FastAPI, PostgreSQL, Supabase, Data Pipelines | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/label-insight-pro) |
-| **ModelForge AI Studio** | Client-side ML training & inference platform running 100% in-browser using WebGL shader bindings for acceleration. | TensorFlow.js, WebGL, React, WebRTC | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/browser-teachable) |
-| **FlowWave AI** | Green Corridor real-time emergency routing combining OSRM pathfinding, WebSockets, and live Leaflet visualizations. | React, Supabase Realtime, OSRM API, Leaflet | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/flowwave-ai) |
-| **Advanced Plagiarism Checker**| Hybrid plagiarism comparison engine utilizing native C shared libraries via ctypes for high-performance string matching. | Python, C (via ctypes), Flask, CORE API | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kasturirasekar/plagarism-fods) |
-| **IPL Performance Analytics**  | High-performance statistical analysis pipeline executing SQL-like aggregations over 180k+ delivery records. | Pandas, NumPy, Matplotlib, Seaborn | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/IPL_Performance_Analytics) |
-| **Top 1000 Movies Dashboard** | Dual BI dashboards analyzing 1,000 IMDb movies across ratings, runtime, and genre. | Tableau, Power BI, Excel | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_dataanalysis-tableau-datavisualization-ugcPost-7299470405520531456-RYOm) |
+| **NutriLabel AI** | Multimodal OCR & semantic retrieval pipeline. | React, FastAPI, PostgreSQL | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/label-insight-pro) |
+| **ModelForge AI Studio** | Client-side ML training platform using WebGL bindings. | TensorFlow.js, WebGL, React | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/browser-teachable) |
+| **FlowWave AI** | Real-time emergency routing using WebSockets & OSRM. | React, Supabase, OSRM API | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/flowwave-ai) |
+| **Advanced Plagiarism Checker**| Hybrid engine utilizing native C shared libraries via ctypes. | Python, C, Flask, CORE API | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/kasturirasekar/plagarism-fods) |
+| **IPL Performance Analytics**  | Statistical analysis pipeline over 180k+ delivery records. | Pandas, NumPy, Matplotlib | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Hemantkumar-Lakhane/IPL_Performance_Analytics) |
 
 </div>
 
 ---
 
-## 💼 Experience & Education
-
-*   **Undergraduate Researcher** @ *Vishwakarma Institute of Technology, Pune*  
-    `Jan 2025 - Present`
-    *   Designed a multimodal data pipeline (OCR + semantic retrieval + LLM reasoning) for food label assessment.
-    *   Co-authored research paper presented at **AdComSys 2026** (UEM Kolkata), to be published in a **Springer** book series.
-    *   Aligned system recommendations with clinical standards (e.g., glycemic index limits for diabetics).
-*   **B.Tech in Computer Science (AI & ML)** @ *Vishwakarma Institute of Technology, Pune*  
-    `2024 - 2028`
-    *   Current GPA: **9.11 / 10**
-
----
-
-## 🏆 Achievements & Competitions
-
-*   **KnowCode 3.0 (National-Level Hackathon):** Secured a position among the **Top 30 teams** (Organized by K. J. Somaiya Institute of Technology & S4DS) — [LinkedIn Post](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_knowcode-hackathon-activity-7421463586226716672-2DLb).
-*   **Merge Conflict 2026 (48-Hour Hackathon):** Participated and built collaborative software prototypes (Organized by MDG Space) — [Certificate Proof](https://www.linkedin.com/posts/hemantkumar-lakhane-22502a327_merge-conflict-48-hour-hackathon-2026-certificate-activity-7438595284831678464-JUiT).
-
----
-
-## 📜 Certifications
-
-*   **Infosys Springboard (2024-2025):**
-    *   [Artificial Intelligence Foundation](https://drive.google.com/file/d/1A1xfr_On_K7CTsElSi4AKLQ83fTOkxsu/view?usp=sharing)
-    *   [Introduction to Deep Learning](https://drive.google.com/file/d/1we4D_G9l7OnjTGrFVc7y4v_-AYISu0FC/view?usp=sharing)
-    *   [Introduction to Natural Language Processing](https://drive.google.com/file/d/1__8Ap7AZPk6agYiBLQAVPdkbxL4hlHAl/view?usp=sharing)
-    *   [Introduction to Artificial Intelligence](https://drive.google.com/file/d/1YRF15q8MA-zmYUyj4ef8qLmbZ7cjPzYI/view?usp=sharing)
-    *   [Front End Web Developer](https://drive.google.com/file/d/1QpUBSRKTP1TAfMf-jQNbLkyNN8oNjFob/view?usp=sharing)
-
----
-
-## 📊 Analytics & Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<table border="0">
-  <tr>
-    <td><img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hemantkumar-Lakhane&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6D28D9&text_color=ffffff&ring_color=8B5CF6"/></td>
-    <td><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemantkumar-Lakhane&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=ffffff"/></td>
-  </tr>
-</table>
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Hemantkumar-Lakhane&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
 
 <br/>
 
+
+
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&area=true)
+
+<br/>
+
+#### 🏙️ 3D Contribution City
+![3D Graph](profile-3d-contrib/profile-night-view.svg)
 
 <!--START_SECTION:waka-->
 
@@ -127,7 +99,7 @@ Python   6 mins                ▒░░░░░░░░░░░░░░░�
 
 <br/>
 
-#### 🐍 Contribution Snake
+#### 🐍 Contribution Graph
 ![Snake Animation](https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg)
 
 </div>
