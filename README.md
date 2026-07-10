@@ -8,8 +8,8 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:00c6ff&height=200&section=header&text=Hemantkumar%20Lakhane&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20CS%20AI/ML%20Student%20%7C%20VIT%20Pune&descAlignY=55&descSize=18)
 
 
-<!-- 3D City Profile -->
-<img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" width="100%" />
+<!-- Banner -->
+<img src="https://private-user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2OTgwNTEsIm5iZiI6MTc4MzY5Nzc1MSwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjU0NDAtODA3Mjg4MjAtZTA2Yi00Zjk2LTljOWUtOWRmNDZmMGNjMGE1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA3MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNzEwVDE1MzU1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI5ZDMzOTg1Yjc2YWY1NjJmYTdmNjUzYWE2NDhiNTNjMzYwMWNhZjk0NzEyNDk3YjQzZDYxNTI5ZDFmOTFlYmUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.Ks8n5L_HLxx5CUJIMPFlZ2yGRPwJzJS9hrtdIQQh62Y" width="100%" />
 
 <!-- Greeting -->
 <h3 align="center">
@@ -128,9 +128,10 @@ Markdown     1 hr 30 mins          ██▓░░░░░░░░░░░░
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </p>
 
-## 🐍 Contribution Snake
+## 🐍 Contribution City & Snake
 
 <p align="center">
+  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" height="250" />
   <img src="https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg" alt="Snake Animation" height="250" />
 </p>
 
