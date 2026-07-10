@@ -1,6 +1,21 @@
+<!-- Wave divider -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
+
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:00c6ff&height=200&section=header&text=Hemantkumar%20Lakhane&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20CS%20AI/ML%20Student%20%7C%20VIT%20Pune&descAlignY=55&descSize=18)
+
+
+<!-- 3D City Profile -->
+<img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" width="100%" />
+
+<!-- Greeting -->
+<h3 align="center">
+  Hello Fellow &lt;Coders /&gt;! 
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/>
+</h3>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&height=50&lines=B.Tech+CS+(AI+%26+ML)+%40+VIT+Pune;Full+Stack+Development+%7C+Applied+ML;Building+Scalable+Intelligent+Systems;Open+to+Internships+%26+Collaborations)](https://git.io/typing-svg)
 
@@ -20,7 +35,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
 ## 🙋‍♂️ About Me
 
@@ -31,7 +48,9 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 *   Ask me about **React, FastAPI, PostgreSQL, and Applied ML**
 *   Reach out at: [lakhanehemant@gmail.com](mailto:lakhanehemant@gmail.com)
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -47,7 +66,9 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
 ## 🚀 Open Source & Projects
 
@@ -63,18 +84,28 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
-## 📊 Deep Analytics
+## 📈 Contribution Statistics & Deep Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hemantkumar-Lakhane&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemantkumar-Lakhane&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=8B5CF6&line=7C3AED&point=FFFFFF" width="100%" />
+</p>
 
 <div align="center">
-  <a href="https://github.com/Hemantkumar-Lakhane">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6" alt="Streak" height="195" />
-  </a>
   <a href="https://leetcode.com/u/hemantkumar_lakhane/">
     <img src="https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono&width=400" alt="LeetCode Stats" height="195" />
   </a>
 </div>
+
+<br/>
 
 <div align="center">
 
@@ -93,19 +124,26 @@ Markdown     1 hr 30 mins          ██▓░░░░░░░░░░░░
 <!--END_SECTION:waka-->
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
-## 🏙️ Contribution City & Snake
+## 🐍 Contribution Snake
 
-<div align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" height="250" />
+<p align="center">
   <img src="https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg" alt="Snake Animation" height="250" />
-</div>
+</p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
 
-<div align="center">
+### 💭 Quote of the Day
 
-*"The best engineers are not those who know the most — they are those who build systems that outlast their assumptions."*
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</p>
