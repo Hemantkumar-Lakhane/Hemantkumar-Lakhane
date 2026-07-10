@@ -8,8 +8,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:4facfe,100:00c6ff&height=200&section=header&text=Hemantkumar%20Lakhane&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20CS%20AI/ML%20Student%20%7C%20VIT%20Pune&descAlignY=55&descSize=18)
 
 
-<!-- Banner -->
-<img src="https://private-user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM2OTgwNTEsIm5iZiI6MTc4MzY5Nzc1MSwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjU0NDAtODA3Mjg4MjAtZTA2Yi00Zjk2LTljOWUtOWRmNDZmMGNjMGE1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA3MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNzEwVDE1MzU1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI5ZDMzOTg1Yjc2YWY1NjJmYTdmNjUzYWE2NDhiNTNjMzYwMWNhZjk0NzEyNDk3YjQzZDYxNTI5ZDFmOTFlYmUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.Ks8n5L_HLxx5CUJIMPFlZ2yGRPwJzJS9hrtdIQQh62Y" width="100%" />
+
 
 <!-- Greeting -->
 <h3 align="center">
@@ -55,7 +54,7 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="400" />
+  <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" height="200" /> &nbsp;&nbsp;&nbsp; <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" height="200" />
   <br/>
 
 | Category | Technologies |
@@ -92,20 +91,23 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 
 ## 📈 Contribution Statistics & Deep Analytics
 
+
+
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hemantkumar-Lakhane&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hemantkumar-Lakhane&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=7C3AED&currStreakLabel=8B5CF6&sideLabels=8B5CF6" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemantkumar-Lakhane&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=8B5CF6&line=7C3AED&point=FFFFFF&area=true&custom_title=Hemant's%20Contribution%20Graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemantkumar-Lakhane&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=8B5CF6&line=7C3AED&point=FFFFFF" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </p>
 
-<div align="center">
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" height="280" />
+  &nbsp;
   <a href="https://leetcode.com/u/hemantkumar_lakhane/">
-    <img src="https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono&width=400" alt="LeetCode Stats" height="195" />
+    <img src="https://leetcard.jacoblin.cool/hemantkumar_lakhane?theme=tokyonight&font=JetBrains%20Mono&ext=activity" alt="LeetCode Stats" height="280" />
   </a>
-</div>
+</p>
 
 <br/>
 
@@ -130,10 +132,9 @@ Markdown     1 hr 30 mins          ██▓░░░░░░░░░░░░
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </p>
 
-## 🐍 Contribution City & Snake
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Graph" height="250" />
   <img src="https://raw.githubusercontent.com/Hemantkumar-Lakhane/Hemantkumar-Lakhane/output/github-contribution-grid-snake.svg" alt="Snake Animation" height="250" />
 </p>
 
