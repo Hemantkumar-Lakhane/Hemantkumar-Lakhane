@@ -116,13 +116,9 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 <!--START_SECTION:waka-->
 
 ```txt
-From: 15 July 2026 - To: 22 July 2026
+From: 16 July 2026 - To: 23 July 2026
 
-JavaScript   1 hr 55 mins          ██████████████████░░░░░░░   72.41 %
-Python       19 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.02 %
-Markdown     16 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.11 %
-CSS          7 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 %
-HTML         1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.06 %
+Python   2 mins                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
