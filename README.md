@@ -116,7 +116,7 @@ I'm a Computer Science student (AI & ML) at VIT Pune with a passion for building
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 August 2026 - To: 17 August 2026
+From: 11 August 2026 - To: 18 August 2026
 
 JavaScript   1 hr 35 mins          ████████████▓░░░░░░░░░░░░   51.25 %
 C++          1 hr 26 mins          ███████████▓░░░░░░░░░░░░░   46.36 %
